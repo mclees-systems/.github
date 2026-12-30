@@ -1,12 +1,27 @@
-## Hi there 👋
+# McLees Network Solutions
 
-<!--
+An independent, non-commercial initiative focused on
+network engineering, open-source software and internet
+infrastructure.
 
-**Here are some ideas to get you started:**
+## Areas of Interest
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- Network Engineering
+- Internet Routing and BGP
+- IPv4 and IPv6 Networking
+- DNS and Internet Infrastructure
+- Network Automation
+- System Administration
+- Open-Source Software
+
+## About
+
+An independent technical lab focused on networking,
+internet infrastructure and open-source development.
+
+Research. Experimentation. Engineering.
+
+## Licensing
+
+Individual projects are subject to their respective
+license terms.
